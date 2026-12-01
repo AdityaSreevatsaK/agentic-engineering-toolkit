@@ -2,9 +2,9 @@
 
 **Generate and test ready-to-run Python agent projects across several frameworks, without rebuilding the same starter code each time.**
 
-**[Get started: Simple step-by-step Windows guide](docs/END_TO_END_RUNBOOK.md)**
+**Testing AET for the first time?** [Run the local developer trial](docs/adoption/independent-trial.md). Generate a RAG app, run its tests and check two answers using sample data.
 
-Open PowerShell, follow the short setup steps and choose a flow. The guide handles project generation, dependencies, tests and local API checks, with no cloud credentials or paid inference for the default demos.
+For a guided demo of the other templates, use the [Windows walkthrough](docs/END_TO_END_RUNBOOK.md).
 
 ## What can AET create?
 
